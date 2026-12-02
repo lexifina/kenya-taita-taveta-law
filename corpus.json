@@ -1,0 +1,21 @@
+{
+ "corpus": "ke/taita-taveta/acts",
+ "path": "kenya/taita-taveta/acts",
+ "acts": 4,
+ "future_branch": "future",
+ "publisher": "County Assembly of Taita-Taveta (Kenya Gazette Supplement, Government Printer)",
+ "name": "Taita-Taveta County",
+ "code": "KE-39",
+ "language": "en",
+ "coverage": "4 acts, 4 dated versions from 2024-03-22 to 2024-03-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2024-03-22",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: County Assembly of Taita-Taveta (Kenya Gazette Supplement, Government Printer).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
